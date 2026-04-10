@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Percentage Calculator</title>
+</head>
+<body>
+  <h2>Percentage Calculator 📊</h2>
+
+  <input type="number" id="marks" placeholder="Marks obtained"><br><br>
+  <input type="number" id="total" placeholder="Total marks"><br><br>
+
+  <button onclick="calculate()">Calculate</button>
+
+  <h3 id="result"></h3>
+
+  <script>
+    function calculate() {
+      let marks = document.getElementById("marks").value;
+      let total = document.getElementById("total").value;
+
+      let percent = (marks / total) * 100;
+
+      document.getElementById("result").innerText =
+        "Percentage: " + percent.toFixed(2) + "%";
+    }
+  </script>
+</body>
+</html>
